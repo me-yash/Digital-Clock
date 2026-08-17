@@ -1,0 +1,28 @@
+@import "tailwindcss";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('./assets/wp5247129-songoku-wallpaper.jpg');
+  background-size: cover;
+  background-repeat: none;
+}
+span{
+  font-size: 100px;
+  color:rgb(255, 255, 255);
+  font-weight: bold;
+}
+.clock{
+  backdrop-filter: blur(2px);
+  padding: 10px;
+  border-radius: 10px;
+  /* border: 1.5px solid blac; */
+}
